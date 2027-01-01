@@ -135,13 +135,13 @@ Open [http://localhost:5173](http://localhost:5173).
 
 | Endpoint | Operation |
 | --- | --- |
-| `POST /api/auth/login/`, `/logout/`; `GET /api/auth/me/` | Sign in, sign out, profile |
-| `/api/departments/`, `/subjects/`, `/faculty/`, `/classrooms/` | Master data |
+| `POST /api/auth/login/`, `/api/auth/logout/`; `GET /api/auth/me/` | Sign in, sign out, profile |
+| `/api/departments/`, `/api/subjects/`, `/api/faculty/`, `/api/classrooms/` | Master data |
 | `GET /api/timeslots/` | Time-slot listing |
-| `/api/faculty-availability/`, `/faculty-assignments/` | Availability and teaching assignments |
-| `POST /api/timetables/generate/`, `/generate_all/` | Generate department schedules |
-| `/api/timetables/`, `/timetable-entries/:id/` | Timetable retrieval and entry operations |
-| `/api/conflict-check/`, `/faculty-workload/`, `/timeslot-occupancy/` | Review scheduling constraints |
+| `/api/faculty-availability/`, `/api/faculty-assignments/` | Availability and teaching assignments |
+| `POST /api/timetables/generate/`, `/api/timetables/generate_all/` | Generate department schedules |
+| `/api/timetables/`, `/api/timetable-entries/:id/` | Timetable retrieval and entry operations |
+| `/api/conflict-check/`, `/api/faculty-workload/`, `/api/timeslot-occupancy/` | Review scheduling constraints |
 | `POST /api/timetables/export-pdf/` | Combined schedule PDF |
 
 The frontend includes a DRF token in the Authorization header and uses client-side navigation guards. Authentication does not replace endpoint-level object and role authorization; verify those separately before a public deployment.
