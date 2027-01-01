@@ -4,6 +4,8 @@ An academic scheduling application for organizing departments, semesters, subjec
 
 **Status:** An academic full-stack project with implemented scheduling, account and export flows. Generated schedules require review; it is not presented as an institution-wide conflict-free solver.
 
+**Public frontend:** [Master Time Table Portal](https://mastertimetable.vercel.app) returned HTTP 200 during documentation review. Hosted API and authenticated scheduling flows were not verified.
+
 ## Capabilities
 
 - Create and maintain departments, subjects, faculty assignments, rooms and time slots.
